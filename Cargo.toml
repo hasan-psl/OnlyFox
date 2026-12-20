@@ -1,0 +1,61 @@
+[workspace]
+resolver = "3"
+members = [
+    "apps/desktop",
+    "apps/system-service",
+    "crates/core",
+    "crates/ipc",
+    "crates/detection",
+    "crates/profiles",
+    "crates/diagnostics",
+    "crates/package-managers/apt",
+    "crates/package-managers/snap",
+    "crates/package-managers/flatpak",
+    "crates/theme-engine",
+    "crates/renderer",
+    "crates/ui",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.92"
+license = "GPL-3.0-or-later"
+publish = false
+
+[workspace.dependencies]
+# Internal workspace crates
+onlyfox-core = { path = "crates/core" }
+onlyfox-ipc = { path = "crates/ipc" }
+onlyfox-detection = { path = "crates/detection" }
+onlyfox-profiles = { path = "crates/profiles" }
+onlyfox-diagnostics = { path = "crates/diagnostics" }
+onlyfox-pkg-apt = { path = "crates/package-managers/apt" }
+onlyfox-pkg-snap = { path = "crates/package-managers/snap" }
+onlyfox-pkg-flatpak = { path = "crates/package-managers/flatpak" }
+onlyfox-theme-engine = { path = "crates/theme-engine" }
+onlyfox-renderer = { path = "crates/renderer" }
+onlyfox-ui = { path = "crates/ui" }
+
+# Shared external dependencies (only crates actively used right now)
+thiserror = "2.0.21"
+serde = { version = "1.0.230", features = ["derive"] }
+toml = "1.2.3"
+tracing = "0.1.45"
+tracing-subscriber = { version = "0.3.24", default-features = false, features = ["env-filter", "fmt", "std"] }
+gtk4 = { version = "0.11.5", features = ["v4_12"] }
+libadwaita = { version = "0.9.2", features = ["v1_5"] }
+zbus = "6.7.0"
+tokio = { version = "1.54.2", features = ["rt", "macros", "signal", "time", "sync"] }
+tempfile = "3.27.0"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+unreachable_pub = "warn"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+unwrap_used = "warn"
+expect_used = "warn"
+todo = "warn"

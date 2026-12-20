@@ -1,0 +1,103 @@
+# Minimal reference theme demonstrating the OnlyFox declarative theme schema.
+# Not a final visual design—purely a functional baseline and fallback theme.
+
+[metadata]
+id = "onlyfox-reference"
+name = "Reference (Default)"
+version = "1.0.0"
+description = "Minimal neutral reference theme demonstrating schema v1 capabilities."
+author = "OnlyFox Project"
+license = "GPL-3.0-or-later"
+
+[compatibility]
+schema_version = 1
+min_engine_api = 1
+
+[metrics]
+card_radius_px = 12.0
+badge_radius_px = 999.0
+spacing_px = 12.0
+
+[variants]
+default_variant = "dark"
+
+[variants.light.palette]
+window_bg = "#fafafa"
+window_fg = "#1e1e1e"
+surface_bg = "#ffffff"
+surface_fg = "#1e1e1e"
+header_bg = "#ebebeb"
+header_fg = "#1e1e1e"
+sidebar_bg = "#f2f2f2"
+sidebar_fg = "#1e1e1e"
+accent_bg = "#3584e4"
+accent_fg = "#ffffff"
+warning_fg = "#ae7b03"
+success_fg = "#26a269"
+error_fg = "#c01c28"
+
+[variants.light.surfaces]
+window_opacity = 1.0
+card_opacity = 1.0
+
+[variants.light.surfaces.accent_gradient]
+kind = "linear"
+angle_deg = 135.0
+stops = [
+    { position = 0.0, color = "#3584e4" },
+    { position = 1.0, color = "#1c71d8" },
+]
+
+[variants.light.borders]
+width_px = 1.0
+color = "#1e1e1e1f"
+
+[variants.light.shadows]
+enabled = true
+offset_y_px = 1.0
+blur_px = 4.0
+color = "#0000001a"
+
+[variants.dark.palette]
+window_bg = "#242424"
+window_fg = "#f6f5f4"
+surface_bg = "#303030"
+surface_fg = "#f6f5f4"
+header_bg = "#2e2e2e"
+header_fg = "#f6f5f4"
+sidebar_bg = "#2a2a2a"
+sidebar_fg = "#f6f5f4"
+accent_bg = "#3584e4"
+accent_fg = "#ffffff"
+warning_fg = "#f8e45c"
+success_fg = "#8ff0a4"
+error_fg = "#ff7b63"
+
+[variants.dark.surfaces]
+window_opacity = 1.0
+card_opacity = 1.0
+
+[variants.dark.surfaces.accent_gradient]
+kind = "linear"
+angle_deg = 135.0
+stops = [
+    { position = 0.0, color = "#3584e4" },
+    { position = 1.0, color = "#62a0ea" },
+]
+
+[variants.dark.borders]
+width_px = 1.0
+color = "#ffffff1c"
+
+[variants.dark.shadows]
+enabled = true
+offset_y_px = 1.0
+blur_px = 6.0
+color = "#00000040"
+
+# Demonstrates capability evaluation: compositor background blur degrades
+# gracefully to a solid surface on the pure GTK CSS backend.
+[effects.blur]
+scope = "compositor_background"
+radius_px = 16.0
+fallback = "solid_surface"

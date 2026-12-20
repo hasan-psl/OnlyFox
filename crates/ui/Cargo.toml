@@ -1,0 +1,18 @@
+[package]
+name = "onlyfox-ui"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+onlyfox-core.workspace = true
+onlyfox-theme-engine.workspace = true
+onlyfox-renderer.workspace = true
+gtk4.workspace = true
+libadwaita.workspace = true
+tracing.workspace = true
+
+[lints]
+workspace = true

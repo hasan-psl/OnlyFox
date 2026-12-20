@@ -1,0 +1,27 @@
+[Unit]
+Description=OnlyFox Privileged Firefox Administration Service
+Documentation=https://github.com/hasan-psl/OnlyFox
+After=dbus.service
+
+[Service]
+Type=dbus
+BusName=org.onlyfox.SystemService1
+ExecStart=/usr/libexec/onlyfox-daemon
+Restart=on-failure
+
+# Sandboxing & least-privilege hardening
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+StateDirectory=onlyfox
+StateDirectoryMode=0755
+ReadWritePaths=-/etc/apt/sources.list.d -/etc/apt/preferences.d -/etc/apt/keyrings -/var/lib/apt -/var/lib/dpkg -/var/cache/apt
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+LockPersonality=true
+MemoryDenyWriteExecute=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,23 @@
+#!/bin/sh
+set -e
+
+case "$1" in
+    configure)
+        install -d -m 0755 /var/lib/onlyfox /var/lib/onlyfox/backups
+        if [ -d /run/systemd/system ] && command -v systemctl >/dev/null 2>&1; then
+            systemctl daemon-reload >/dev/null 2>&1 || true
+            systemctl reload dbus.service >/dev/null 2>&1 || true
+            systemctl reset-failed onlyfox-daemon.service >/dev/null 2>&1 || true
+            systemctl enable onlyfox-daemon.service >/dev/null 2>&1 || true
+            systemctl restart onlyfox-daemon.service >/dev/null 2>&1 || true
+        fi
+        ;;
+    abort-upgrade|abort-remove|abort-deconfigure)
+        ;;
+    *)
+        echo "postinst called with unknown argument '$1'" >&2
+        exit 1
+        ;;
+esac
+
+exit 0

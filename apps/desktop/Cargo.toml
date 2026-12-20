@@ -1,0 +1,25 @@
+[package]
+name = "onlyfox-desktop"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+onlyfox-core.workspace = true
+onlyfox-ipc.workspace = true
+onlyfox-detection.workspace = true
+onlyfox-profiles.workspace = true
+onlyfox-diagnostics.workspace = true
+onlyfox-pkg-apt.workspace = true
+onlyfox-pkg-snap.workspace = true
+onlyfox-pkg-flatpak.workspace = true
+onlyfox-theme-engine.workspace = true
+onlyfox-renderer.workspace = true
+onlyfox-ui.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,118 @@
+# Aurora theme — twilight indigo blending into glacial cyan with softer
+# rounded panes and subtle rim highlights on native GTK4/libadwaita.
+
+[metadata]
+id = "aurora"
+name = "Aurora"
+version = "1.0.0"
+description = "Twilight indigo and glacial cyan theme with luminous rim highlights."
+author = "OnlyFox Project"
+license = "GPL-3.0-or-later"
+
+[compatibility]
+schema_version = 1
+min_engine_api = 1
+
+[metrics]
+card_radius_px = 16.0
+badge_radius_px = 999.0
+spacing_px = 12.0
+
+[variants]
+default_variant = "dark"
+
+[variants.light.palette]
+window_bg = "#e8eff9"
+window_fg = "#13172a"
+surface_bg = "#f7faff"
+surface_fg = "#13172a"
+header_bg = "#dfe6f7"
+header_fg = "#13172a"
+sidebar_bg = "#e1e8f8"
+sidebar_fg = "#1b203a"
+accent_bg = "#4b52cf"
+accent_fg = "#ffffff"
+warning_fg = "#946200"
+success_fg = "#0f7a6d"
+error_fg = "#b82348"
+
+[variants.light.surfaces]
+window_opacity = 0.94
+card_opacity = 0.80
+
+[variants.light.surfaces.accent_gradient]
+kind = "linear"
+angle_deg = 125.0
+stops = [
+    { position = 0.0, color = "#d5dffb" },
+    { position = 0.48, color = "#e6eef9" },
+    { position = 1.0, color = "#c8ecf2" },
+]
+
+[variants.light.borders]
+width_px = 1.0
+color = "#4b52cf2b"
+
+[variants.light.shadows]
+enabled = true
+offset_y_px = 3.0
+blur_px = 16.0
+color = "#1f2b5a1c"
+
+[variants.dark.palette]
+window_bg = "#101424"
+window_fg = "#eef1fb"
+surface_bg = "#1b223a"
+surface_fg = "#eef1fb"
+header_bg = "#14192e"
+header_fg = "#eef1fb"
+sidebar_bg = "#13182b"
+sidebar_fg = "#dde4f7"
+accent_bg = "#79c7ff"
+accent_fg = "#0b1224"
+warning_fg = "#fae272"
+success_fg = "#73ecd8"
+error_fg = "#ff859d"
+
+[variants.dark.surfaces]
+window_opacity = 0.94
+card_opacity = 0.78
+
+[variants.dark.surfaces.accent_gradient]
+kind = "linear"
+angle_deg = 130.0
+stops = [
+    { position = 0.0, color = "#24244a" },
+    { position = 0.5, color = "#131c33" },
+    { position = 1.0, color = "#13303d" },
+]
+
+[variants.dark.borders]
+width_px = 1.0
+color = "#79c7ff33"
+
+[variants.dark.shadows]
+enabled = true
+offset_y_px = 4.0
+blur_px = 18.0
+color = "#03071466"
+
+# Optional visual effect declarations (evaluated against active backend caps).
+[effects.color_adjustments]
+brightness = 1.0
+contrast = 1.0
+saturation = 1.1
+fallback = "disable"
+
+[effects.blur]
+scope = "compositor_background"
+radius_px = 3.0
+fallback = "translucent_tint"
+
+[effects.refraction]
+strength = 0.85
+fallback = "translucent_tint"
+
+[effects.noise]
+intensity = 0.1
+fallback = "disable"

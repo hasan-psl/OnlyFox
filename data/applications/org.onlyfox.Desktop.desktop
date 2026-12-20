@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=OnlyFox
+GenericName=Firefox Manager
+Comment=Manage Firefox installations, Mozilla APT repositories, policies, diagnostics, and profiles
+Exec=onlyfox-desktop
+Icon=onlyfox
+Terminal=false
+Categories=Settings;PackageManager;
+Keywords=Firefox;Mozilla;APT;Repository;Profile;Browser;
+StartupNotify=true
+StartupWMClass=org.onlyfox.Desktop

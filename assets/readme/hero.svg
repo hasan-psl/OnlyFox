@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="390" viewBox="0 0 1200 390"
+     role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">OnlyFox — Native Firefox administration for Linux</title>
+  <desc id="hero-desc">OnlyFox hero banner featuring the Folded Mask brand symbol, core value statement, platform badges, and a summary card of its multi-source detection, verified Mozilla APT trust, user-scoped profiles, and Polkit-gated daemon.</desc>
+
+  <defs>
+    <linearGradient id="bg-base" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141A22"/>
+      <stop offset="52%" stop-color="#18212B"/>
+      <stop offset="100%" stop-color="#121E2E"/>
+    </linearGradient>
+    <radialGradient id="glow-amber" cx="12%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#E89A49" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#E89A49" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-glacier" cx="88%" cy="76%" r="54%">
+      <stop offset="0%" stop-color="#5BA8FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#5BA8FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-aurora" cx="62%" cy="8%" r="40%">
+      <stop offset="0%" stop-color="#79C7FF" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#79C7FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7EDF2" stop-opacity="0.30"/>
+      <stop offset="45%" stop-color="#79C7FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#E89A49" stop-opacity="0.26"/>
+    </linearGradient>
+    <linearGradient id="card-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#263344" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#1A2431" stop-opacity="0.92"/>
+    </linearGradient>
+    <clipPath id="outer-clip">
+      <rect x="0" y="0" width="1200" height="390" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#outer-clip)">
+    <rect width="1200" height="390" fill="url(#bg-base)"/>
+    <rect width="1200" height="390" fill="url(#glow-amber)"/>
+    <rect width="1200" height="390" fill="url(#glow-glacier)"/>
+    <rect width="1200" height="390" fill="url(#glow-aurora)"/>
+
+    <!-- Subtle decorative facet echo in far background -->
+    <path d="M980 -40 L1240 160 L1060 430 L880 180 Z" fill="#5BA8FF" fill-opacity="0.035"/>
+    <path d="M-40 280 L210 420 L380 390 L-40 160 Z" fill="#E89A49" fill-opacity="0.035"/>
+  </g>
+
+  <!-- Crisp outer glass rim -->
+  <rect x="1" y="1" width="1198" height="388" rx="27" fill="none" stroke="url(#rim-stroke)" stroke-width="1.5"/>
+
+  <!-- LEFT: Brand mark + Title + Value + Metadata -->
+  <g transform="translate(64 54)">
+    <!-- Official OnlyFox Folded Mask symbol (dark variant, exact paths) -->
+    <g transform="translate(0 0) scale(0.32)">
+      <path fill="#E7EDF2" fill-rule="evenodd" d="M28 36 L92 70 L128 56 L164 70 L228 36 L208 144 L128 220 L48 144 Z M60 88 L102 110 L122 164 L78 132 Z M196 88 L154 110 L134 164 L178 132 Z"/>
+      <path fill="#E89A49" fill-rule="evenodd" d="M100 78 L128 66 L156 78 L128 140 Z"/>
+    </g>
+
+    <!-- Category eyebrow -->
+    <text x="102" y="34"
+          font-family="ui-monospace, SFMono-Regular, Menlo, 'Ubuntu Mono', monospace"
+          font-size="16" font-weight="600" letter-spacing="1.6" fill="#E89A49">
+      RUST · GTK4 · LIBADWAITA
+    </text>
+    <text x="102" y="60"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, Cantarell, sans-serif"
+          font-size="18" fill="#9BAAB8">
+      Linux-exclusive Firefox administration
+    </text>
+
+    <!-- Display wordmark -->
+    <text x="0" y="148"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, Cantarell, sans-serif"
+          font-size="68" font-weight="800" letter-spacing="-1.6" fill="#E7EDF2">
+      OnlyFox
+    </text>
+
+    <!-- Concrete two-line promise -->
+    <text x="0" y="196"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, Cantarell, sans-serif"
+          font-size="22" font-weight="400" fill="#CBD6E2">
+      Install, verify, diagnose, and manage Firefox sources
+    </text>
+    <text x="0" y="226"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, Cantarell, sans-serif"
+          font-size="22" font-weight="400" fill="#CBD6E2">
+      and user profiles — without running your desktop app as root.
+    </text>
+
+    <!-- Platform & release pills -->
+    <g transform="translate(0 258)" font-family="ui-monospace, SFMono-Regular, Menlo, 'Ubuntu Mono', monospace" font-size="16" font-weight="600">
+      <rect x="0" y="0" width="98" height="34" rx="17" fill="#5BA8FF" fill-opacity="0.14" stroke="#5BA8FF" stroke-opacity="0.38"/>
+      <text x="49" y="22" text-anchor="middle" fill="#8BC4FF">v0.1.0</text>
+
+      <rect x="112" y="0" width="150" height="34" rx="17" fill="#E7EDF2" fill-opacity="0.07" stroke="#E7EDF2" stroke-opacity="0.18"/>
+      <text x="187" y="22" text-anchor="middle" fill="#E7EDF2">Ubuntu 26.04+</text>
+
+      <rect x="276" y="0" width="126" height="34" rx="17" fill="#E7EDF2" fill-opacity="0.07" stroke="#E7EDF2" stroke-opacity="0.18"/>
+      <text x="339" y="22" text-anchor="middle" fill="#E7EDF2">Debian 13+</text>
+
+      <rect x="416" y="0" width="174" height="34" rx="17" fill="#E89A49" fill-opacity="0.14" stroke="#E89A49" stroke-opacity="0.38"/>
+      <text x="503" y="22" text-anchor="middle" fill="#F2B875">GPL-3.0-or-later</text>
+    </g>
+  </g>
+
+  <!-- RIGHT: Stylized live-architecture snapshot card -->
+  <g transform="translate(722 52)">
+    <rect x="0" y="0" width="416" height="286" rx="20" fill="url(#card-sheen)" stroke="#E7EDF2" stroke-opacity="0.18" stroke-width="1.2"/>
+    <!-- Window dots + title -->
+    <circle cx="24" cy="24" r="5" fill="#E89A49" fill-opacity="0.85"/>
+    <circle cx="42" cy="24" r="5" fill="#9BAAB8" fill-opacity="0.45"/>
+    <circle cx="60" cy="24" r="5" fill="#7BE89C" fill-opacity="0.75"/>
+    <text x="208" y="29" text-anchor="middle"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, Cantarell, sans-serif"
+          font-size="16" font-weight="600" fill="#CBD6E2">
+      System Overview
+    </text>
+    <line x1="18" y1="48" x2="398" y2="48" stroke="#E7EDF2" stroke-opacity="0.10"/>
+
+    <!-- Row 1: System Service -->
+    <g transform="translate(20 62)">
+      <rect width="376" height="48" rx="12" fill="#141A22" fill-opacity="0.62" stroke="#E7EDF2" stroke-opacity="0.08"/>
+      <text x="16" y="30"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, Cantarell, sans-serif"
+            font-size="18" font-weight="600" fill="#E7EDF2">onlyfox-daemon</text>
+      <rect x="266" y="10" width="96" height="28" rx="14" fill="#7BE89C" fill-opacity="0.16" stroke="#7BE89C" stroke-opacity="0.42"/>
+      <text x="314" y="29" text-anchor="middle"
+            font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+            font-size="14" font-weight="700" fill="#7BE89C">Connected</text>
+    </g>
+
+    <!-- Row 2: Sources -->
+    <g transform="translate(20 118)">
+      <rect width="376" height="48" rx="12" fill="#141A22" fill-opacity="0.62" stroke="#E7EDF2" stroke-opacity="0.08"/>
+      <text x="16" y="30"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, Cantarell, sans-serif"
+            font-size="15.5" font-weight="600" fill="#E7EDF2">APT · Snap · Flatpak · AppImage</text>
+      <rect x="294" y="10" width="68" height="28" rx="14" fill="#5BA8FF" fill-opacity="0.16" stroke="#5BA8FF" stroke-opacity="0.42"/>
+      <text x="328" y="29" text-anchor="middle"
+            font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+            font-size="14" font-weight="700" fill="#8BC4FF">Active</text>
+    </g>
+
+    <!-- Row 3: Mozilla APT Key -->
+    <g transform="translate(20 174)">
+      <rect width="376" height="48" rx="12" fill="#141A22" fill-opacity="0.62" stroke="#E7EDF2" stroke-opacity="0.08"/>
+      <text x="16" y="30"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, Cantarell, sans-serif"
+            font-size="18" font-weight="600" fill="#E7EDF2">Mozilla APT Signing Key</text>
+      <rect x="278" y="10" width="84" height="28" rx="14" fill="#7BE89C" fill-opacity="0.16" stroke="#7BE89C" stroke-opacity="0.42"/>
+      <text x="320" y="29" text-anchor="middle"
+            font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+            font-size="14" font-weight="700" fill="#7BE89C">Verified</text>
+    </g>
+
+    <!-- Row 4: Profiles -->
+    <g transform="translate(20 230)">
+      <rect width="376" height="40" rx="10" fill="#141A22" fill-opacity="0.45"/>
+      <text x="16" y="26"
+            font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+            font-size="15" fill="#9BAAB8">Profiles: user-scoped · read-only safe</text>
+    </g>
+  </g>
+</svg>

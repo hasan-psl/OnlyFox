@@ -1,0 +1,22 @@
+[package]
+name = "onlyfox-daemon"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+onlyfox-core.workspace = true
+onlyfox-ipc.workspace = true
+onlyfox-pkg-apt.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+zbus = { workspace = true, features = ["tokio"] }
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints]
+workspace = true

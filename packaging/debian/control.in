@@ -1,0 +1,27 @@
+Package: onlyfox
+Version: @VERSION@
+Section: admin
+Priority: optional
+Architecture: @ARCH@
+Maintainer: Hasan Imroz <hasanimroz.personal@gmail.com>
+Homepage: https://github.com/hasan-psl/OnlyFox
+Installed-Size: @INSTALLED_SIZE@
+Depends: @SHLIBS_DEPENDS@, dbus, polkitd | policykit-1, gpg, hicolor-icon-theme, desktop-file-utils, curl
+Recommends: apt
+Description: Firefox installation, repository, and profile manager for Linux
+ OnlyFox is a native GTK4 and libadwaita desktop application for managing
+ Firefox on Linux. It separates an unprivileged desktop interface from a
+ hardened, Polkit-authorized system daemon so everyday inspection and
+ profile management never require root privileges.
+ .
+ Key features:
+  - Detect Firefox installations across APT, Snap, Flatpak, and AppImage
+  - Track release channels (Stable, ESR, Beta, Nightly) separately from sources
+  - Verify and manage the official Mozilla APT repository and signing keys
+  - Manage APT source-preference pinning independently of Snap and Flatpak
+  - Discover and inspect user Firefox profiles safely under user permissions
+  - Run health diagnostics with quick actions and copyable fix guides
+  - Customize appearance with declarative themes (Reference, Glacier, Aurora)
+ .
+ Source code and issue tracker:
+ https://github.com/hasan-psl/OnlyFox

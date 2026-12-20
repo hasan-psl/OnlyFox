@@ -1,0 +1,48 @@
+# Rust / Cargo build outputs (keep Cargo.lock tracked for binary apps)
+/target/
+
+# Packaging artifacts
+/dist/
+*.deb
+*.ddeb
+*.udeb
+*.changes
+*.buildinfo
+*.orig.tar.*
+*.debian.tar.*
+
+# Temporary, backup, and swap files
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+*.orig
+*.rej
+
+# Logs and local runtime cache files
+*.log
+update-checks.tsv
+author-avatar.img
+
+# Secrets and local environment overrides
+.env
+.env.*
+*.pem
+*.key
+
+# Editor and IDE directories
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local agent scratch files
+/.agents/scratch/
+/.agent/
+/.claude/

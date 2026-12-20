@@ -1,0 +1,5 @@
+[D-BUS Service]
+Name=org.onlyfox.SystemService1
+Exec=/usr/libexec/onlyfox-daemon
+User=root
+SystemdService=onlyfox-daemon.service

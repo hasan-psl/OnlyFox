@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="260" viewBox="0 0 1200 260"
+     role="img" aria-labelledby="st-title st-desc">
+  <title id="st-title">Supported Package Sources and Built-In Themes</title>
+  <desc id="st-desc">Two-panel comparison showing APT, Snap, Flatpak, and AppImage capabilities alongside color palettes for the Reference, Glacier, and Aurora built-in themes.</desc>
+
+  <rect width="1200" height="260" rx="22" fill="#141A22" stroke="#E7EDF2" stroke-opacity="0.14" stroke-width="1.2"/>
+
+  <!-- Left panel: Package Sources -->
+  <g transform="translate(36 28)">
+    <text x="0" y="22"
+          font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+          font-size="15" font-weight="700" letter-spacing="1.2" fill="#E89A49">PACKAGE SOURCES</text>
+    <text x="0" y="48"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, sans-serif"
+          font-size="18" fill="#9BAAB8">Channel and source are always tracked separately.</text>
+
+    <g transform="translate(0 70)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, sans-serif" font-size="18">
+      <!-- APT -->
+      <rect width="268" height="60" rx="14" fill="#1C2633" stroke="#7BE89C" stroke-opacity="0.32"/>
+      <text x="16" y="26" font-weight="700" fill="#E7EDF2">APT</text>
+      <text x="16" y="48" font-size="15" fill="#9BAAB8">Detect · Update · Pin · Manage</text>
+      <circle cx="246" cy="22" r="5" fill="#7BE89C"/>
+
+      <!-- Snap -->
+      <rect x="282" width="268" height="60" rx="14" fill="#1C2633" stroke="#5BA8FF" stroke-opacity="0.28"/>
+      <text x="298" y="26" font-weight="700" fill="#E7EDF2">Snap</text>
+      <text x="298" y="48" font-size="15" fill="#9BAAB8">Detect · Check · Force Stop</text>
+      <circle cx="528" cy="22" r="5" fill="#5BA8FF"/>
+
+      <!-- Flatpak -->
+      <rect y="72" width="268" height="60" rx="14" fill="#1C2633" stroke="#5BA8FF" stroke-opacity="0.28"/>
+      <text x="16" y="98" font-weight="700" fill="#E7EDF2">Flatpak</text>
+      <text x="16" y="120" font-size="15" fill="#9BAAB8">Detect · Check · Force Stop</text>
+      <circle cx="246" cy="94" r="5" fill="#5BA8FF"/>
+
+      <!-- AppImage -->
+      <rect x="282" y="72" width="268" height="60" rx="14" fill="#1C2633" stroke="#E7EDF2" stroke-opacity="0.18"/>
+      <text x="298" y="98" font-weight="700" fill="#E7EDF2">AppImage</text>
+      <text x="298" y="120" font-size="15" fill="#9BAAB8">Detect · Force Stop</text>
+      <circle cx="528" cy="94" r="5" fill="#9BAAB8"/>
+    </g>
+  </g>
+
+  <!-- Vertical divider -->
+  <line x1="618" y1="30" x2="618" y2="230" stroke="#E7EDF2" stroke-opacity="0.12"/>
+
+  <!-- Right panel: Built-in themes -->
+  <g transform="translate(650 28)">
+    <text x="0" y="22"
+          font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+          font-size="15" font-weight="700" letter-spacing="1.2" fill="#5BA8FF">BUILT-IN THEMES</text>
+    <text x="0" y="48"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, sans-serif"
+          font-size="18" fill="#9BAAB8">Declarative TOML manifests · Light &amp; Dark variants.</text>
+
+    <!-- Swatch 1: Reference -->
+    <g transform="translate(0 72)">
+      <rect width="160" height="128" rx="14" fill="#242424" stroke="#FFFFFF" stroke-opacity="0.16"/>
+      <rect x="14" y="14" width="132" height="50" rx="8" fill="#303030" stroke="#FFFFFF" stroke-opacity="0.10"/>
+      <circle cx="34" cy="39" r="10" fill="#3584E4"/>
+      <rect x="52" y="34" width="76" height="10" rx="5" fill="#F6F5F4" fill-opacity="0.72"/>
+      <text x="14" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, sans-serif" font-size="18" font-weight="700" fill="#F6F5F4">Reference</text>
+      <text x="14" y="113" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#9BAAB8">Neutral baseline</text>
+    </g>
+
+    <!-- Swatch 2: Glacier -->
+    <g transform="translate(176 72)">
+      <rect width="160" height="128" rx="14" fill="#141820" stroke="#5BA8FF" stroke-opacity="0.40"/>
+      <rect x="14" y="14" width="132" height="50" rx="8" fill="#202734" stroke="#D6E6FF" stroke-opacity="0.22"/>
+      <circle cx="34" cy="39" r="10" fill="#5BA8FF"/>
+      <rect x="52" y="34" width="76" height="10" rx="5" fill="#EEF3FA" fill-opacity="0.78"/>
+      <text x="14" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, sans-serif" font-size="18" font-weight="700" fill="#EEF3FA">Glacier</text>
+      <text x="14" y="113" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#8BC4FF">Steel-blue rim</text>
+    </g>
+
+    <!-- Swatch 3: Aurora -->
+    <g transform="translate(352 72)">
+      <rect width="160" height="128" rx="14" fill="#101424" stroke="#79C7FF" stroke-opacity="0.42"/>
+      <rect x="14" y="14" width="132" height="50" rx="8" fill="#1B223A" stroke="#79C7FF" stroke-opacity="0.28"/>
+      <circle cx="34" cy="39" r="10" fill="#79C7FF"/>
+      <rect x="52" y="34" width="76" height="10" rx="5" fill="#EEF1FB" fill-opacity="0.78"/>
+      <text x="14" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, sans-serif" font-size="18" font-weight="700" fill="#EEF1FB">Aurora</text>
+      <text x="14" y="113" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#73ECD8">Indigo &amp; cyan</text>
+    </g>
+  </g>
+</svg>

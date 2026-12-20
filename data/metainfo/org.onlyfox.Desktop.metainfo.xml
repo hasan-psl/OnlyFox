@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.onlyfox.Desktop</id>
+
+  <name>OnlyFox</name>
+  <summary>Manage Firefox installations, repositories, policies, diagnostics, and profiles</summary>
+
+  <developer id="io.github.hasan-psl">
+    <name>Hasan Imroz</name>
+  </developer>
+
+  <metadata_license>FSFAP</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+
+  <description>
+    <p>
+      OnlyFox is a native GTK4 and libadwaita desktop application for administering
+      Firefox on Linux. It separates an unprivileged desktop interface from a
+      hardened, Polkit-authorized system daemon so everyday inspection and profile
+      management never require root privileges.
+    </p>
+    <ul>
+      <li>Detect multiple Firefox installations across APT, Snap, Flatpak, and AppImage</li>
+      <li>Track release channels (Stable, ESR, Beta, Nightly) separately from package sources</li>
+      <li>Verify and manage the official Mozilla APT repository and OpenPGP signing keys</li>
+      <li>Configure APT source-preference pinning without affecting Snap or Flatpak</li>
+      <li>Discover and inspect Firefox profiles safely under normal user permissions</li>
+      <li>Diagnose installation, repository, policy, and profile issues with fix guides</li>
+      <li>Customize appearance with declarative themes (Reference, Glacier, Aurora)</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">org.onlyfox.Desktop.desktop</launchable>
+  <icon type="stock">onlyfox</icon>
+
+  <categories>
+    <category>Settings</category>
+    <category>PackageManager</category>
+  </categories>
+
+  <keywords>
+    <keyword>Firefox</keyword>
+    <keyword>Mozilla</keyword>
+    <keyword>APT</keyword>
+    <keyword>Repository</keyword>
+    <keyword>Profile</keyword>
+    <keyword>Browser</keyword>
+  </keywords>
+
+  <url type="homepage">https://github.com/hasan-psl/OnlyFox</url>
+  <url type="bugtracker">https://github.com/hasan-psl/OnlyFox/issues</url>
+  <url type="vcs-browser">https://github.com/hasan-psl/OnlyFox</url>
+
+  <content_rating type="oars-1.1" />
+
+  <releases>
+    <release version="0.1.0" date="2026-12-20">
+      <description>
+        <p>Initial Debian/Ubuntu package release of OnlyFox.</p>
+        <ul>
+          <li>Multi-source Firefox detection (APT, Snap, Flatpak, AppImage)</li>
+          <li>Read-only profile discovery and storage inspection</li>
+          <li>Polkit-gated system service for Mozilla APT repository, pinning, and package management</li>
+          <li>Diagnostics engine with quick actions and copyable fix guides</li>
+          <li>Declarative theme engine with Reference, Glacier, and Aurora themes</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+
+  <recommends>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </recommends>
+
+  <provides>
+    <binary>onlyfox-desktop</binary>
+  </provides>
+</component>

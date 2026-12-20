@@ -1,0 +1,19 @@
+[package]
+name = "onlyfox-detection"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+onlyfox-core.workspace = true
+onlyfox-pkg-apt.workspace = true
+onlyfox-pkg-snap.workspace = true
+onlyfox-pkg-flatpak.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints]
+workspace = true

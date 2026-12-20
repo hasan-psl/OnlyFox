@@ -1,0 +1,118 @@
+# Glacier theme — crisp icy steel-blue palette with subtle specular rim
+# highlights and clean translucent layering on native GTK4/libadwaita.
+
+[metadata]
+id = "glacier"
+name = "Glacier"
+version = "1.0.0"
+description = "Crisp icy steel-blue theme with subtle frosted highlights."
+author = "OnlyFox Project"
+license = "GPL-3.0-or-later"
+
+[compatibility]
+schema_version = 1
+min_engine_api = 1
+
+[metrics]
+card_radius_px = 14.0
+badge_radius_px = 999.0
+spacing_px = 12.0
+
+[variants]
+default_variant = "dark"
+
+[variants.light.palette]
+window_bg = "#eef2f7"
+window_fg = "#121820"
+surface_bg = "#f8fbff"
+surface_fg = "#121820"
+header_bg = "#e4ebf4"
+header_fg = "#121820"
+sidebar_bg = "#e7edf6"
+sidebar_fg = "#16202c"
+accent_bg = "#1b64c2"
+accent_fg = "#ffffff"
+warning_fg = "#9a6700"
+success_fg = "#1a7f4b"
+error_fg = "#b4232c"
+
+[variants.light.surfaces]
+window_opacity = 0.96
+card_opacity = 0.84
+
+[variants.light.surfaces.accent_gradient]
+kind = "linear"
+angle_deg = 135.0
+stops = [
+    { position = 0.0, color = "#dce9fb" },
+    { position = 0.55, color = "#eef3fa" },
+    { position = 1.0, color = "#e4eef9" },
+]
+
+[variants.light.borders]
+width_px = 1.0
+color = "#1020381f"
+
+[variants.light.shadows]
+enabled = true
+offset_y_px = 2.0
+blur_px = 10.0
+color = "#0d1b2a14"
+
+[variants.dark.palette]
+window_bg = "#141820"
+window_fg = "#eef3fa"
+surface_bg = "#202734"
+surface_fg = "#eef3fa"
+header_bg = "#181d27"
+header_fg = "#eef3fa"
+sidebar_bg = "#171c26"
+sidebar_fg = "#e3ebf6"
+accent_bg = "#5ba8ff"
+accent_fg = "#0b1422"
+warning_fg = "#f8e45c"
+success_fg = "#7be89c"
+error_fg = "#ff8570"
+
+[variants.dark.surfaces]
+window_opacity = 0.96
+card_opacity = 0.82
+
+[variants.dark.surfaces.accent_gradient]
+kind = "linear"
+angle_deg = 145.0
+stops = [
+    { position = 0.0, color = "#24354e" },
+    { position = 0.5, color = "#171d28" },
+    { position = 1.0, color = "#1c2838" },
+]
+
+[variants.dark.borders]
+width_px = 1.0
+color = "#d6e6ff26"
+
+[variants.dark.shadows]
+enabled = true
+offset_y_px = 3.0
+blur_px = 14.0
+color = "#00000052"
+
+# Optional visual effect declarations (evaluated against active backend caps).
+[effects.color_adjustments]
+brightness = 1.0
+contrast = 1.0
+saturation = 1.1
+fallback = "disable"
+
+[effects.blur]
+scope = "compositor_background"
+radius_px = 3.0
+fallback = "translucent_tint"
+
+[effects.refraction]
+strength = 0.65
+fallback = "translucent_tint"
+
+[effects.noise]
+intensity = 0.1
+fallback = "disable"
