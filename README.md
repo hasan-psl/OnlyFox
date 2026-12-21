@@ -81,7 +81,19 @@ Switch instantly between **Reference**, **Glacier**, and **Aurora** across **Fol
 
 Targets **Ubuntu 26.04 LTS+**, **Ubuntu 26.10**, and **Debian 13+** (`amd64`).
 
-### Option 1 · Build and install the native `.deb` package
+### Option 1 · Download the pre-built `.deb` package (Recommended)
+
+Grab **`onlyfox_0.1.0-1_amd64.deb`** (and optional `SHA256SUMS`) from [**GitHub Releases**](https://github.com/hasan-psl/OnlyFox/releases/latest) ([direct `v0.1.0` download](https://github.com/hasan-psl/OnlyFox/releases/download/v0.1.0/onlyfox_0.1.0-1_amd64.deb)):
+
+```bash
+# Verify integrity (optional, when SHA256SUMS is downloaded alongside the .deb)
+sha256sum -c SHA256SUMS
+
+# Install (resolves dependencies and enables onlyfox-daemon automatically)
+sudo apt install ./onlyfox_0.1.0-1_amd64.deb
+```
+
+### Option 2 · Build and install from source
 
 ```bash
 git clone https://github.com/hasan-psl/OnlyFox.git
@@ -92,7 +104,7 @@ sudo apt install ./dist/onlyfox_0.1.0-1_amd64.deb
 
 Installing the package registers the desktop entry, hicolor icons, AppStream metadata, D-Bus policy, Polkit actions, and enables `onlyfox-daemon.service` automatically.
 
-### Option 2 · Run the desktop app directly
+### Option 3 · Run the desktop app directly
 
 ```bash
 cargo run -p onlyfox-desktop
