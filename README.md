@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="#inside-onlyfox">Preview</a> ·
   <a href="#install--first-use">Install</a> ·
   <a href="#key-capabilities">Capabilities</a> ·
   <a href="#security--architecture">Architecture</a> ·
@@ -17,11 +18,63 @@
 ---
 
 <p align="center">
+  <img src="./assets/readme/section-preview.svg" width="100%" alt="01 Inside OnlyFox">
+</p>
+
+## Inside OnlyFox
+
+Real screenshots running natively on Ubuntu 26.10 with `onlyfox-daemon` connected over D-Bus and Polkit:
+
+<p align="center">
+  <img src="./assets/screenshots/overview-dark.png" width="49%" alt="OnlyFox Overview page showing connected system service, detected Firefox installation, discovered profiles, verified Mozilla APT repository, and diagnostics summary.">
+  <img src="./assets/screenshots/installations-detected_installations-highlight.png" width="49%" alt="OnlyFox Installations page showing APT marked Available and Active, Running/Healthy/Default badges, Up to Date status, and Check for Update, Update, Force Stop, and Remove actions.">
+</p>
+
+<p align="center">
+  <sub><strong>Overview</strong> (connected daemon &amp; live summary) &nbsp;·&nbsp; <strong>Installations</strong> (source-sensitive update checks &amp; process control)</sub>
+</p>
+
+### Built-In Declarative Themes
+
+Switch instantly between **Reference**, **Glacier**, and **Aurora** across **Follow System**, **Light**, and **Dark** modes — zero arbitrary code execution:
+
+<p align="center">
+  <img src="./assets/screenshots/settings-with_glacier_theme_active.png" width="32%" alt="OnlyFox Settings page with Glacier dark theme active.">
+  <img src="./assets/screenshots/settings-with_aurora_theme_active.png" width="32%" alt="OnlyFox Settings page with Aurora dark theme active.">
+  <img src="./assets/screenshots/settings-light_theme.png" width="32%" alt="OnlyFox Settings page with Aurora light theme active.">
+</p>
+
+<p align="center">
+  <sub><strong>Glacier</strong> (Dark) &nbsp;·&nbsp; <strong>Aurora</strong> (Dark) &nbsp;·&nbsp; <strong>Aurora</strong> (Light)</sub>
+</p>
+
+<details>
+  <summary><strong>Explore Repositories, Policies, Profiles &amp; Diagnostics</strong></summary>
+  <br>
+  <p align="center">
+    <img src="./assets/screenshots/repositories.png" width="49%" alt="OnlyFox Repositories page showing configured Mozilla APT source, trusted OpenPGP fingerprint verification, and remote availability check.">
+    <img src="./assets/screenshots/policies.png" width="49%" alt="OnlyFox Policies page showing APT pinning rules separately from Snap, Flatpak, and AppImage.">
+  </p>
+  <p align="center">
+    <sub><strong>Repositories</strong> (fingerprint verification &amp; conflict detection) &nbsp;·&nbsp; <strong>Policies</strong> (independent per-source rules)</sub>
+  </p>
+  <p align="center">
+    <img src="./assets/screenshots/profiles.png" width="49%" alt="OnlyFox Profiles page showing discovered user profiles, lock status, storage sizes, and safe symlink warnings.">
+    <img src="./assets/screenshots/diagnostics.png" width="49%" alt="OnlyFox Diagnostics page showing sorted errors, warnings, and info findings with quick actions and Fix Guide buttons.">
+  </p>
+  <p align="center">
+    <sub><strong>Profiles</strong> (unprivileged inspection &amp; lock detection) &nbsp;·&nbsp; <strong>Diagnostics</strong> (actionable findings &amp; Fix Guides)</sub>
+  </p>
+</details>
+
+<br>
+
+<p align="center">
   <img src="./assets/readme/sources-themes.svg" width="100%" alt="Supported Firefox package sources (APT, Snap, Flatpak, AppImage) and built-in declarative themes (Reference, Glacier, Aurora).">
 </p>
 
 <p align="center">
-  <img src="./assets/readme/section-install.svg" width="100%" alt="01 Install and First Use">
+  <img src="./assets/readme/section-install.svg" width="100%" alt="02 Install and First Use">
 </p>
 
 ## Install & First Use
@@ -58,7 +111,7 @@ Removing OnlyFox stops and removes only its own service and files — your Firef
 ---
 
 <p align="center">
-  <img src="./assets/readme/section-features.svg" width="100%" alt="02 Key Capabilities">
+  <img src="./assets/readme/section-features.svg" width="100%" alt="03 Key Capabilities">
 </p>
 
 ## Key Capabilities
@@ -76,7 +129,7 @@ Removing OnlyFox stops and removes only its own service and files — your Firef
 ---
 
 <p align="center">
-  <img src="./assets/readme/section-architecture.svg" width="100%" alt="03 Security and Architecture">
+  <img src="./assets/readme/section-architecture.svg" width="100%" alt="04 Security and Architecture">
 </p>
 
 ## Security & Architecture
@@ -102,4 +155,4 @@ Removing OnlyFox stops and removes only its own service and files — your Firef
 
 Created and maintained by **Hasan Imroz** ([@hasan-psl](https://github.com/hasan-psl) · `hasanimroz.personal@gmail.com`).
 
-Licensed under **GPL-3.0-or-later**. Official OnlyFox brand artwork lives in [`onlyfox-branding/`](./onlyfox-branding/) and is not derived from Firefox trademarks.
+Licensed under [**GPL-3.0-or-later**](./LICENSE) (see [copyright notice](./NOTICE)). Official OnlyFox brand artwork lives in [`onlyfox-branding/`](./onlyfox-branding/) and is not derived from Firefox trademarks.
